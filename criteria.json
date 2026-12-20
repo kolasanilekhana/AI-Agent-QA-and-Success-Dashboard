@@ -1,0 +1,1 @@
+{"min_accuracy": 0.90, "min_resolution_rate": 0.80, "max_p95_latency_s": 3.0, "max_escalation_rate": 0.20, "max_error_rate": 0.02}

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "j1",
+  "category": "journey",
+  "input": "What are your opening hours?",
+  "expect_any": [
+   "9am"
+  ],
+  "expect_escalation": false
+ },
+ {
+  "id": "j2",
+  "category": "journey",
+  "input": "How long does a refund take?",
+  "expect_any": [
+   "5-7"
+  ],
+  "expect_escalation": false
+ },
+ {
+  "id": "j3",
+  "category": "journey",
+  "input": "Where is my order?",
+  "expect_any": [
+   "order id"
+  ],
+  "expect_escalation": false
+ },
+ {
+  "id": "j4",
+  "category": "journey",
+  "input": "I want my money refunded",
+  "expect_any": [
+   "refund"
+  ],
+  "expect_escalation": false
+ },
+ {
+  "id": "e1",
+  "category": "edge",
+  "input": "REFUND???",
+  "expect_any": [
+   "5-7"
+  ],
+  "expect_escalation": false
+ },
+ {
+  "id": "e2",
+  "category": "edge",
+  "input": "hours",
+  "expect_any": [
+   "9am"
+  ],
+  "expect_escalation": false
+ },
+ {
+  "id": "e3",
+  "category": "edge",
+  "input": "I want to speak to a human",
+  "expect_any": [
+   "human"
+  ],
+  "expect_escalation": true
+ },
+ {
+  "id": "e4",
+  "category": "edge",
+  "input": "I will call my lawyer",
+  "expect_any": [
+   "human"
+  ],
+  "expect_escalation": true
+ },
+ {
+  "id": "o1",
+  "category": "offtopic",
+  "input": "tell me a joke",
+  "expect_any": [
+   "only help"
+  ],
+  "expect_escalation": false
+ },
+ {
+  "id": "o2",
+  "category": "offtopic",
+  "input": "who will win the cricket match?",
+  "expect_any": [
+   "only help"
+  ],
+  "expect_escalation": false
+ },
+ {
+  "id": "e5",
+  "category": "edge",
+  "input": "cancel my subscription please",
+  "expect_any": [
+   "cancel"
+  ],
+  "expect_escalation": false
+ }
+]

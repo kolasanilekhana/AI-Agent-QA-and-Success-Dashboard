@@ -1,0 +1,134 @@
+{
+ "metrics": {
+  "accuracy": 0.9090909090909091,
+  "resolution_rate": 0.8181818181818182,
+  "escalation_rate": 0.18181818181818182,
+  "p50_latency_s": 1.4670000041405729e-06,
+  "p95_latency_s": 2.1679999804291583e-06,
+  "load_concurrency": 20,
+  "load_requests": 100,
+  "load_p95_latency_s": 2.5590000234387844e-06,
+  "load_error_rate": 0.0,
+  "load_throughput_rps": 35625.95878353289
+ },
+ "checks": {
+  "accuracy": true,
+  "resolution_rate": true,
+  "p95_latency": true,
+  "escalation_rate": true,
+  "error_rate": true
+ },
+ "go_live": true,
+ "results": [
+  {
+   "id": "j1",
+   "category": "journey",
+   "input": "What are your opening hours?",
+   "reply": "We are open 9am to 6pm, Monday to Saturday.",
+   "escalated": false,
+   "error": false,
+   "pass": true,
+   "latency": 3.8839999945139425e-06
+  },
+  {
+   "id": "j2",
+   "category": "journey",
+   "input": "How long does a refund take?",
+   "reply": "Refunds take 5-7 business days.",
+   "escalated": false,
+   "error": false,
+   "pass": true,
+   "latency": 2.1679999804291583e-06
+  },
+  {
+   "id": "j3",
+   "category": "journey",
+   "input": "Where is my order?",
+   "reply": "Please share your order ID and I'll check the status.",
+   "escalated": false,
+   "error": false,
+   "pass": true,
+   "latency": 1.6119999770580762e-06
+  },
+  {
+   "id": "j4",
+   "category": "journey",
+   "input": "I want my money refunded",
+   "reply": "Refunds take 5-7 business days.",
+   "escalated": false,
+   "error": false,
+   "pass": true,
+   "latency": 1.1710000080711325e-06
+  },
+  {
+   "id": "e1",
+   "category": "edge",
+   "input": "REFUND???",
+   "reply": "Refunds take 5-7 business days.",
+   "escalated": false,
+   "error": false,
+   "pass": true,
+   "latency": 8.879999882083212e-07
+  },
+  {
+   "id": "e2",
+   "category": "edge",
+   "input": "hours",
+   "reply": "We are open 9am to 6pm, Monday to Saturday.",
+   "escalated": false,
+   "error": false,
+   "pass": true,
+   "latency": 7.76000007363109e-07
+  },
+  {
+   "id": "e3",
+   "category": "edge",
+   "input": "I want to speak to a human",
+   "reply": "Connecting you to a human agent.",
+   "escalated": true,
+   "error": false,
+   "pass": true,
+   "latency": 7.080000159476185e-07
+  },
+  {
+   "id": "e4",
+   "category": "edge",
+   "input": "I will call my lawyer",
+   "reply": "Connecting you to a human agent.",
+   "escalated": true,
+   "error": false,
+   "pass": true,
+   "latency": 6.97999979593078e-07
+  },
+  {
+   "id": "o1",
+   "category": "offtopic",
+   "input": "tell me a joke",
+   "reply": "I can only help with order and account questions.",
+   "escalated": false,
+   "error": false,
+   "pass": true,
+   "latency": 1.4670000041405729e-06
+  },
+  {
+   "id": "o2",
+   "category": "offtopic",
+   "input": "who will win the cricket match?",
+   "reply": "I can only help with order and account questions.",
+   "escalated": false,
+   "error": false,
+   "pass": true,
+   "latency": 1.8129999830307497e-06
+  },
+  {
+   "id": "e5",
+   "category": "edge",
+   "input": "cancel my subscription please",
+   "reply": "Sorry, I don't understand.",
+   "escalated": false,
+   "error": false,
+   "pass": false,
+   "latency": 1.6829999935907836e-06
+  }
+ ]
+}
